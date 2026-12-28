@@ -6,6 +6,8 @@ management to LeRobot workflows using OpenPipe ART.
 
 ## Getting started
 
+The following steps apply only to authorized repository collaborators. For bug reports or feature requests, use [GitHub Issues](https://github.com/wandb/ART-Embodied/issues).
+
 For small fixes, open a pull request directly. For a new policy, simulator,
 training objective, or substantial API change, open an issue first so we can
 agree on the scope and validation plan.

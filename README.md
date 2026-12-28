@@ -748,6 +748,9 @@ runtime (`model_loader: native`); RLinf is not a dependency.
 ## Relationship to ART
 
 ART-Embodied is an add-on to OpenPipe ART, with optional robotics dependencies.
+
+Only authorized repository collaborators can open pull requests. For bug reports or feature requests, use [GitHub Issues](https://github.com/wandb/ART-Embodied/issues).
+
 Contributions are welcome for reproducible benchmarks, policy and simulator
 adapters, and W&B/Weave integration. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
